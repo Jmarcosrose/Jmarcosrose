@@ -24,9 +24,7 @@
 ![Logo_Java](https://github.com/Jmarcosrose/Jmarcosrose/blob/98e46b5a41a527319623d89fbf53cc569dbff9b8/Logo_Java.jpg)
 
 - [ ] Programming 
-![Logo_JS](https://github.com/Jmarcosrose/Jmarcosrose/blob/2992e8f405fc841f46d2273426ad92d090e8ef29/Logo_JS.jpg)
-
->*He terminado el curso Fundamentos y Lógica de Programación.* ♠
+![Logo_JS](https://github.com/Jmarcosrose/Jmarcosrose/blob/2992e8f405fc841f46d2273426ad92d090e8ef29/Logo_JS.jpg8880f6ba2cb01bb76c2780e3aa3eCómo estudiar Programación.80f6ba2cb01bb76c2780e3aa3eC.* ♠
 > 
 >> **Curso estudiado con el gran MoureDev.**
 
