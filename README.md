@@ -24,8 +24,10 @@
 ![Logo_Java](https://github.com/Jmarcosrose/Jmarcosrose/blob/98e46b5a41a527319623d89fbf53cc569dbff9b8/Logo_Java.jpg)
 
 - [ ] Programming 
-![Logo_JS](https://github.com/Jmarcosrose/Jmarcosrose/blob/2992e8f405fc841f46d2273426ad92d090e8ef29/Logo_JS.jpg8880f6ba2cb01bb76c2780e3aa3eCómo estudiar Programación.80f6ba2cb01bb76c2780e3aa3eC.* ♠
-> 
+![Logo_JS](https://github.com/Jmarcosrose/Jmarcosrose/blob/2992e8f405fc841f46d2273426ad92d090e8ef29/Logo_JS.jpg8880f6ba2cb01bb76c2780e3aa3e
+
+
+> He terminado el curso "Cómo estudiar Programación".
 >> **Curso estudiado con el gran MoureDev.**
 
 > También he terminado el curso de Git/GitHub para poder avanzar de buena forma en el curso (también con MoureDev). Y sigo aprendiendo de éstas herramientas para poder lograr el objetivo de ser un buen usuario de Git/GitHub.
