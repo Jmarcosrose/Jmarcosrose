@@ -28,7 +28,7 @@
 
 
 > He terminado el curso "Cómo estudiar Programación". A la par estoy estudiando "Fundamentos y Lógica de Programación".
->> **Curso estudiado con el gran MoureDev.**
+>> **Ambos cursos estudiados del gran MoureDev.**
 
 > También he terminado el curso de Git/GitHub para poder avanzar de buena forma en el curso (también con MoureDev). Y sigo aprendiendo de éstas herramientas para poder lograr el objetivo de ser un buen usuario de Git/GitHub.
 >
